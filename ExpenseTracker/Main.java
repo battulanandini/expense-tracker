@@ -7,7 +7,7 @@ public class Main {
 
         while (true) {
             System.out.println("\n===== EXPENSE TRACKER =====");
-            System.out.println("1. Add expense");
+            System.out.println("1. Add Expense Details");
             System.out.println("2. View all expenses");
             System.out.println("3. Delete expense");
             System.out.println("4. Show total");
