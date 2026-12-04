@@ -12,7 +12,7 @@ public class Main {
             System.out.println("3. Delete expense");
             System.out.println("4. Show total");
             System.out.println("5. Show total by category");
-            System.out.println("6. Exit");
+            System.out.println("6. Close");
             System.out.print("Choose: ");
 
             String choice = sc.nextLine().trim();
