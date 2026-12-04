@@ -29,11 +29,15 @@ public class Main {
                         System.out.println("Invalid amount.");
                         break;
                     }
-                    System.out.print("Category (FOOD, TRAVEL, SHOPPING, BILLS, OTHER): ");
+                    Category[] cats = Category.values();
+                    for (int i = 0; i < cats.length; i++) {
+                        System.out.println((i + 1) + ". " + cats[i]);
+                    }
+                    System.out.print("Choose category number: ");
                     try {
-                        Category cat = Category.valueOf(sc.nextLine().trim().toUpperCase());
-                        manager.addExpense(title, amount, cat);
-                    } catch (IllegalArgumentException e) {
+                        int num = Integer.parseInt(sc.nextLine().trim());
+                        manager.addExpense(title, amount, cats[num - 1]);
+                    } catch (NumberFormatException | ArrayIndexOutOfBoundsException e) {
                         System.out.println("Invalid category.");
                     }
                     break;
