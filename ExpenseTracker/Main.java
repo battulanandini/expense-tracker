@@ -59,7 +59,7 @@ public class Main {
                     manager.showByCategory();
                     break;
                 case "6":
-                    System.out.println("Goodbye!");
+                    System.out.println("Thank you for using Expense Tracker. Goodbye!");
                     sc.close();
                     return;
                 default:
